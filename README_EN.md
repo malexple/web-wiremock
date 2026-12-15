@@ -175,3 +175,6 @@ Pull requests are welcome. For major changes please open an issue first.
 ## ☕ Support the project
 If Web WireMock saves you time — consider supporting further development:
 [boosty.to/malexple](https://boosty.to/malexple)
+
+## License
+This project is licensed under the [MIT License](LICENSE).
